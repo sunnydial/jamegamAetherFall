@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://c526dmtq8yt23"]
+
+[ext_resource type="Script" uid="uid://crmnw3ldr3xev" path="res://addons/drag_and_drop/scripts/draggable.gd" id="1_gkdl1"]
+[ext_resource type="Script" uid="uid://djdmnemxrx7bg" path="res://addons/drag_and_drop/resources/draggable_types/draggable_type.gd" id="2_3212e"]
+[ext_resource type="Texture2D" uid="uid://41rime8w4e7b" path="res://assets/Other/IMG_3284.PNG" id="3_gkdl1"]
+[ext_resource type="Script" uid="uid://c3x5xurbl2vr4" path="res://scenes/drag.gd" id="4_3212e"]
+
+[sub_resource type="Resource" id="Resource_3q3ag"]
+script = ExtResource("2_3212e")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sbgyh"]
+size = Vector2(14, 14)
+
+[node name="draggable" type="Node2D" unique_id=2084323336]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1636946160]
+script = ExtResource("4_3212e")
+color_id = 4
+
+[node name="Draggable" type="Node" parent="Area2D" unique_id=1347041489 node_paths=PackedStringArray("area_reference")]
+script = ExtResource("1_gkdl1")
+area_reference = NodePath("..")
+type = SubResource("Resource_3q3ag")
+metadata/_custom_type_script = "uid://crmnw3ldr3xev"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=887857600]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="Sprite2D" type="Sprite2D" parent="Area2D" unique_id=527968206]
+texture = ExtResource("3_gkdl1")

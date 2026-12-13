@@ -1,0 +1,492 @@
+[gd_scene format=3 uid="uid://4lbx4aiolr6o"]
+
+[ext_resource type="Texture2D" uid="uid://sgmq15ap14cn" path="res://assets/Other/IMG_3281.PNG" id="1_ebq2e"]
+[ext_resource type="Script" uid="uid://nj1hdjl1vob2" path="res://addons/drag_and_drop/scripts/drop_zone.gd" id="2_gnlqp"]
+[ext_resource type="Script" uid="uid://b5wqxyc42r5u" path="res://addons/drag_and_drop/resources/drop_behaviors/drop_behavior_reject.gd" id="3_jaoqn"]
+[ext_resource type="Script" uid="uid://djdmnemxrx7bg" path="res://addons/drag_and_drop/resources/draggable_types/draggable_type.gd" id="4_726jt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sbgyh"]
+size = Vector2(16, 16)
+
+[sub_resource type="Resource" id="Resource_d4ula"]
+script = ExtResource("3_jaoqn")
+
+[sub_resource type="Resource" id="Resource_ns5hy"]
+script = ExtResource("4_726jt")
+
+[node name="grid" type="Node2D" unique_id=718990276]
+
+[node name="box1" type="Sprite2D" parent="." unique_id=376934353]
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box1" unique_id=361252476]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box1/Area2D" unique_id=77430926]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box1/Area2D" unique_id=733742979 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box2" type="Sprite2D" parent="." unique_id=1780750402]
+position = Vector2(16, 0)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box2" unique_id=1297014896]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box2/Area2D" unique_id=116843912]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box2/Area2D" unique_id=622171584 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box3" type="Sprite2D" parent="." unique_id=570603144]
+position = Vector2(32, 0)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box3" unique_id=312629269]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box3/Area2D" unique_id=849963795]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box3/Area2D" unique_id=987682235 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box4" type="Sprite2D" parent="." unique_id=1790991245]
+position = Vector2(48, 0)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box4" unique_id=59340013]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box4/Area2D" unique_id=103345002]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box4/Area2D" unique_id=1357428526 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box5" type="Sprite2D" parent="." unique_id=1608720732]
+position = Vector2(64, 0)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box5" unique_id=769375720]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box5/Area2D" unique_id=128309543]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box5/Area2D" unique_id=1749498143 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box6" type="Sprite2D" parent="." unique_id=1618009399]
+position = Vector2(80, 0)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box6" unique_id=52242610]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box6/Area2D" unique_id=127542839]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box6/Area2D" unique_id=1057560878 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box7" type="Sprite2D" parent="." unique_id=1196971891]
+position = Vector2(96, 0)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box7" unique_id=1779194752]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box7/Area2D" unique_id=1839827114]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box7/Area2D" unique_id=1962455655 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box11" type="Sprite2D" parent="." unique_id=2004854416]
+position = Vector2(48, 16)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box11" unique_id=1777929054]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box11/Area2D" unique_id=829246702]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box11/Area2D" unique_id=1198197637 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box12" type="Sprite2D" parent="." unique_id=1877757597]
+position = Vector2(64, 16)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box12" unique_id=1104206565]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box12/Area2D" unique_id=754718853]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box12/Area2D" unique_id=819531449 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box13" type="Sprite2D" parent="." unique_id=1875131060]
+position = Vector2(80, 16)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box13" unique_id=1011803366]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box13/Area2D" unique_id=428823060]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box13/Area2D" unique_id=506713806 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box14" type="Sprite2D" parent="." unique_id=984009580]
+position = Vector2(96, 16)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box14" unique_id=1989163174]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box14/Area2D" unique_id=848944415]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box14/Area2D" unique_id=2061334927 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box8" type="Sprite2D" parent="." unique_id=1289760006]
+position = Vector2(0, 16)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box8" unique_id=37902347]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box8/Area2D" unique_id=17533902]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box8/Area2D" unique_id=447173227 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box9" type="Sprite2D" parent="." unique_id=1999329306]
+position = Vector2(16, 16)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box9" unique_id=262096770]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box9/Area2D" unique_id=1407550446]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box9/Area2D" unique_id=893433771 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box10" type="Sprite2D" parent="." unique_id=1249945182]
+position = Vector2(32, 16)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box10" unique_id=1272681341]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box10/Area2D" unique_id=278494250]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box10/Area2D" unique_id=1147207094 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box15" type="Sprite2D" parent="." unique_id=1599664461]
+position = Vector2(0, 32)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box15" unique_id=1134298470]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box15/Area2D" unique_id=849018345]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box15/Area2D" unique_id=1668118070 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box16" type="Sprite2D" parent="." unique_id=1352158536]
+position = Vector2(16, 32)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box16" unique_id=1617519242]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box16/Area2D" unique_id=1889904342]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box16/Area2D" unique_id=372320296 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box17" type="Sprite2D" parent="." unique_id=1090992626]
+position = Vector2(32, 32)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box17" unique_id=1699315460]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box17/Area2D" unique_id=1282108620]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box17/Area2D" unique_id=114557296 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box18" type="Sprite2D" parent="." unique_id=807036256]
+position = Vector2(48, 32)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box18" unique_id=305313952]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box18/Area2D" unique_id=8778589]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box18/Area2D" unique_id=334581618 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box19" type="Sprite2D" parent="." unique_id=947255941]
+position = Vector2(64, 32)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box19" unique_id=57079613]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box19/Area2D" unique_id=498986082]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box19/Area2D" unique_id=1294468981 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box20" type="Sprite2D" parent="." unique_id=1720694665]
+position = Vector2(80, 32)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box20" unique_id=1894904122]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box20/Area2D" unique_id=1421242396]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box20/Area2D" unique_id=1089787379 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box21" type="Sprite2D" parent="." unique_id=781435689]
+position = Vector2(96, 32)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box21" unique_id=1788595833]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box21/Area2D" unique_id=1942566558]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box21/Area2D" unique_id=1691849844 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box22" type="Sprite2D" parent="." unique_id=384523581]
+position = Vector2(48, 48)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box22" unique_id=1269474901]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box22/Area2D" unique_id=977061121]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box22/Area2D" unique_id=1571812383 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box23" type="Sprite2D" parent="." unique_id=308956008]
+position = Vector2(64, 48)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box23" unique_id=1847517795]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box23/Area2D" unique_id=2087104520]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box23/Area2D" unique_id=1887076814 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box24" type="Sprite2D" parent="." unique_id=1043016829]
+position = Vector2(80, 48)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box24" unique_id=939759952]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box24/Area2D" unique_id=114834968]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box24/Area2D" unique_id=822794652 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box25" type="Sprite2D" parent="." unique_id=1061371717]
+position = Vector2(96, 48)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box25" unique_id=809262073]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box25/Area2D" unique_id=1623793395]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box25/Area2D" unique_id=1180511705 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box26" type="Sprite2D" parent="." unique_id=2009764790]
+position = Vector2(0, 48)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box26" unique_id=477254391]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box26/Area2D" unique_id=35542917]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box26/Area2D" unique_id=1696913158 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box27" type="Sprite2D" parent="." unique_id=424053737]
+position = Vector2(16, 48)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box27" unique_id=2128162357]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box27/Area2D" unique_id=249024689]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box27/Area2D" unique_id=583638877 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
+
+[node name="box28" type="Sprite2D" parent="." unique_id=1504165314]
+position = Vector2(32, 48)
+texture = ExtResource("1_ebq2e")
+
+[node name="Area2D" type="Area2D" parent="box28" unique_id=1017831196]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="box28/Area2D" unique_id=4944217]
+shape = SubResource("RectangleShape2D_sbgyh")
+
+[node name="DropZone" type="Node2D" parent="box28/Area2D" unique_id=1819122929 node_paths=PackedStringArray("attach_spot")]
+script = ExtResource("2_gnlqp")
+attach_spot = NodePath("..")
+drop_behavior = SubResource("Resource_d4ula")
+snap_style = 1
+accepted_draggable_types = Array[ExtResource("4_726jt")]([SubResource("Resource_ns5hy")])
+metadata/_custom_type_script = "uid://nj1hdjl1vob2"
